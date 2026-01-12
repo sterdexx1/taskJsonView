@@ -1,0 +1,105 @@
+databaseChangeLog:
+  - changeSet:
+      id: add-user
+      author: Ivan
+      changes:
+        - insert:
+            tableName: user
+            columns:
+              - column:
+                  name: name
+                  value: 'Ivan'
+              - column:
+                  name: surname
+                  value: 'Timofeev'
+              - column:
+                  name: email
+                  value: 'ivan-t@inbox.ru'
+        - insert:
+            tableName: user
+            columns:
+              - column:
+                  name: name
+                  value: 'Semen'
+              - column:
+                  name: surname
+                  value: 'Lobanov'
+              - column:
+                  name: email
+                  value: 'semen-l@gmail.com'
+  - changeSet:
+      id: add-orders
+      author: Ivan
+      changes:
+        - insert:
+            tableName: orders
+            columns:
+              - column:
+                  name: name
+                  value: 'Tomato'
+              - column:
+                  name: price
+                  value: '100'
+              - column:
+                  name: amount
+                  value: '1'
+              - column:
+                  name: status
+                  value: 'OK'
+              - column:
+                  name: user_id
+                  value: '1'
+        - insert:
+            tableName: orders
+            columns:
+              - column:
+                  name: name
+                  value: 'Cucumber'
+              - column:
+                  name: price
+                  value: '200'
+              - column:
+                  name: amount
+                  value: '1'
+              - column:
+                  name: status
+                  value: 'WAIT'
+              - column:
+                  name: user_id
+                  value: '1'
+        - insert:
+            tableName: orders
+            columns:
+              - column:
+                  name: name
+                  value: 'Potato'
+              - column:
+                  name: price
+                  value: '150'
+              - column:
+                  name: amount
+                  value: '1'
+              - column:
+                  name: status
+                  value: 'OK'
+              - column:
+                  name: user_id
+                  value: '1'
+        - insert:
+            tableName: orders
+            columns:
+              - column:
+                  name: name
+                  value: 'Potato'
+              - column:
+                  name: price
+                  value: '150'
+              - column:
+                  name: amount
+                  value: '1'
+              - column:
+                  name: status
+                  value: 'WAIT'
+              - column:
+                  name: user_id
+                  value: '2'
